@@ -1,0 +1,12 @@
+.claude/
+CLAUDE.md
+
+# dwm build artifacts
+dwm/*.o
+dwm/dwm
+dwm/dwm-*.tar.gz
+
+# local
+*.swp
+*.bak
+.DS_Store
