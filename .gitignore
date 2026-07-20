@@ -6,6 +6,9 @@ dwm/*.o
 dwm/dwm
 dwm/dwm-*.tar.gz
 
+# go build artifacts
+hypr-monitor-watch/bin/
+
 # local
 *.swp
 *.bak
